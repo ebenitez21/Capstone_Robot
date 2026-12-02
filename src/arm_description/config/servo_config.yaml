@@ -1,0 +1,30 @@
+moveit_servo:
+  use_gazebo: true
+  command_in_type: "speed_units"
+  scale:
+    linear: 0.45
+    rotational: 1.2
+    joint: 0.8
+  publish_period: 0.01
+  low_latency_mode: false
+  command_out_type: trajectory_msgs/JointTrajectory
+  publish_joint_positions: true
+  publish_joint_velocities: false
+  publish_joint_accelerations: false
+  smoothing_filter_plugin_name: "online_signal_smoothing::ButterworthFilterPlugin"
+  is_primary_planning_scene_monitor: true
+  move_group_name: arm
+  planning_frame: base_link
+  ee_frame: link_6
+  robot_link_command_frame: base_link
+  incoming_command_timeout: 0.50
+  num_outgoing_halt_msgs_to_publish: 4
+  lower_singularity_threshold: 50.0
+  hard_stop_singularity_threshold: 100.0
+  joint_limit_margins: [0.05, 0.05, 0.05, 0.05, 0.05, 0.05]
+  cartesian_command_in_topic: ~/delta_twist_cmds
+  joint_command_in_topic: ~/delta_joint_cmds
+  joint_topic: /joint_states
+  status_topic: ~/status
+  command_out_topic: /arm_controller/joint_trajectory
+  check_collisions: false

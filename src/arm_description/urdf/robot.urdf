@@ -1,0 +1,491 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="onshape_export">
+  <link name="world" />
+  <joint name="world_to_base" type="fixed">
+    <parent link="world" />
+    <child link="base_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="link_5">
+    <inertial>
+      <origin xyz="-0.000000 0.311087 0.223584" rpy="0 0 0" />
+      <mass value="0.2815" />
+      <inertia ixx="0.000385" ixy="-0.000000" ixz="0.000000" iyy="0.000317" iyz="0.000000" izz="0.000315" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.311087 0.218359 0.0325006" rpy="-1.15939 1.57079 -2.73018" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_49_1__body1.stl" />
+      </geometry>
+      <material name="imported_49_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.311087 0.218359 0.0325006" rpy="-1.15939 1.57079 -2.73018" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_49_1__body1.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_4">
+    <inertial>
+      <origin xyz="-0.000367 0.313011 0.114457" rpy="0 0 0" />
+      <mass value="0.4162" />
+      <inertia ixx="0.002165" ixy="-0.000000" ixz="0.000004" iyy="0.002095" iyz="-0.000014" izz="0.000677" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_38_1__body1.stl" />
+      </geometry>
+      <material name="imported_38_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_38_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_36_1__body1.stl" />
+      </geometry>
+      <material name="imported_36_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_36_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_40_1__body1.stl" />
+      </geometry>
+      <material name="imported_40_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_40_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_44_1__body1.stl" />
+      </geometry>
+      <material name="imported_44_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_44_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_32_1__body1.stl" />
+      </geometry>
+      <material name="imported_32_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_32_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_39_1__body1.stl" />
+      </geometry>
+      <material name="imported_39_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_39_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_29_1__body1.stl" />
+      </geometry>
+      <material name="imported_29_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_29_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_31_1__body1.stl" />
+      </geometry>
+      <material name="imported_31_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00014994 -0.311087 -0.01636" rpy="-4.23516e-22 -0 -9.31695e-17" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_31_1__body1.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_3">
+    <inertial>
+      <origin xyz="0.000695 0.310692 -0.073759" rpy="0 0 0" />
+      <mass value="0.7372" />
+      <inertia ixx="0.002886" ixy="0.000021" ixz="0.000034" iyy="0.002432" iyz="-0.000091" izz="0.001413" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.282817 -0.116145 0.0392506" rpy="-2.35619 1.57079 2.35619" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_35_1__body1.stl" />
+      </geometry>
+      <material name="imported_35_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.282817 -0.116145 0.0392506" rpy="-2.35619 1.57079 2.35619" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_35_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.282817 -0.116145 0.0392506" rpy="-2.3562 1.57079 2.35619" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_19_1__body1.stl" />
+      </geometry>
+      <material name="imported_19_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.282817 -0.116145 0.0392506" rpy="-2.3562 1.57079 2.35619" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_19_1__body1.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_2">
+    <inertial>
+      <origin xyz="0.010508 0.085171 -0.141822" rpy="0 0 0" />
+      <mass value="2.2041" />
+      <inertia ixx="0.027597" ixy="-0.000945" ixz="0.004187" iyy="0.012060" iyz="0.003177" izz="0.031096" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.093252 -0.03983 -0.0317522" rpy="-3.14159 0.975301 -1.42953e-21" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_18_1__body1.stl" />
+      </geometry>
+      <material name="imported_18_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.093252 -0.03983 -0.0317522" rpy="-3.14159 0.975301 -1.42953e-21" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_18_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.074869 -0.099924 0.04075" rpy="-0.551933 1.57079 -3.14159" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_15_1__body1.stl" />
+      </geometry>
+      <material name="imported_15_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.074869 -0.099924 0.04075" rpy="-0.551933 1.57079 -3.14159" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_15_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.074869 -0.099924 0.04075" rpy="-0.551933 1.57079 -3.14159" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_14_1__body1.stl" />
+      </geometry>
+      <material name="imported_14_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.074869 -0.099924 0.04075" rpy="-0.551933 1.57079 -3.14159" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_14_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.074869 -0.099924 0.04075" rpy="-0.551933 1.57079 -3.14159" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_13_1__body1.stl" />
+      </geometry>
+      <material name="imported_13_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.074869 -0.099924 0.04075" rpy="-0.551933 1.57079 -3.14159" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_13_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.093252 -0.03983 -0.0317522" rpy="-3.14159 0.975301 -1.42953e-21" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_16_1__body1.stl" />
+      </geometry>
+      <material name="imported_16_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.093252 -0.03983 -0.0317522" rpy="-3.14159 0.975301 -1.42953e-21" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_16_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.093252 -0.03983 -0.0317522" rpy="-3.14159 0.975301 -1.42953e-21" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_17_1__body1.stl" />
+      </geometry>
+      <material name="imported_17_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.093252 -0.03983 -0.0317522" rpy="-3.14159 0.975301 -1.42953e-21" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_17_1__body1.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_1">
+    <inertial>
+      <origin xyz="-0.001946 -0.100305 -0.130111" rpy="0 0 0" />
+      <mass value="2.6003" />
+      <inertia ixx="0.010026" ixy="0.000396" ixz="-0.000937" iyy="0.009635" iyz="-0.000591" izz="0.010774" />
+    </inertial>
+    <visual>
+      <origin xyz="-5.99345e-08 -0.133 0.153001" rpy="1.57079 -2.11758e-22 1.11022e-16" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_12_1__body1.stl" />
+      </geometry>
+      <material name="imported_12_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-5.99345e-08 -0.133 0.153001" rpy="1.57079 -2.11758e-22 1.11022e-16" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_12_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-5.99345e-08 -0.133 0.153001" rpy="1.57079 -2.11758e-22 1.11022e-16" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_11_1__body1.stl" />
+      </geometry>
+      <material name="imported_11_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-5.99345e-08 -0.133 0.153001" rpy="1.57079 -2.11758e-22 1.11022e-16" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_11_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-5.99345e-08 -0.133 0.153001" rpy="1.57079 -2.11758e-22 1.11022e-16" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_10_1__body1.stl" />
+      </geometry>
+      <material name="imported_10_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-5.99345e-08 -0.133 0.153001" rpy="1.57079 -2.11758e-22 1.11022e-16" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_10_1__body1.stl" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-5.99345e-08 -0.133 0.153001" rpy="1.57079 -2.11758e-22 1.11022e-16" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_9_1__body1.stl" />
+      </geometry>
+      <material name="imported_9_1__body1_material">
+        <color rgba="0.392157 0.392157 0.431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-5.99345e-08 -0.133 0.153001" rpy="1.57079 -2.11758e-22 1.11022e-16" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_9_1__body1.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.000002 -0.217334 -0.126599" rpy="0 0 0" />
+      <mass value="1.5821" />
+      <inertia ixx="0.005502" ixy="0.000000" ixz="-0.000000" iyy="0.007077" iyz="-0.000070" izz="0.006089" />
+    </inertial>
+    <visual>
+      <origin xyz="-2.82719e-39 -0.133001 0.2735" rpy="1.5708 7.98106e-41 3.88615e-40" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_8_1__body1.stl" />
+      </geometry>
+      <material name="imported_8_1__body1_material">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-2.82719e-39 -0.133001 0.2735" rpy="1.5708 7.98106e-41 3.88615e-40" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_8_1__body1.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_1" type="revolute">
+    <origin xyz="1.9542e-17 -1.97652e-06 0.114" rpy="-3.67321e-06 7.98106e-41 3.88615e-40" />
+    <parent link="base_link" />
+    <child link="link_1" />
+    <axis xyz="-0 -0 -1" />
+    <limit effort="55.3" velocity="0.82" lower="-3.141592653589793" upper="3.141592653589793" />
+    <dynamics damping="2.5" friction="0.5" />
+  </joint>
+  <joint name="joint_2" type="revolute">
+    <origin xyz="0.0276759 -0.0391103 0.11317" rpy="-1.5708 3.04094e-06 0.975301" />
+    <parent link="link_1" />
+    <child link="link_2" />
+    <axis xyz="-0 -0 -1" />
+    <limit effort="110.6" velocity="0.82" lower="-1.2217" upper="2.618" />
+    <dynamics damping="2.5" friction="0.5" />
+  </joint>
+  <joint name="joint_3" type="revolute">
+    <origin xyz="0.172321 -0.279847 0.0025" rpy="1.3221e-21 -1.29066e-16 5.21772e-22" />
+    <parent link="link_2" />
+    <child link="link_3" />
+    <axis xyz="-0 -0 -1" />
+    <limit effort="73.7" velocity="0.82" lower="-1.6406" upper="1.7453" />
+    <dynamics damping="2.5" friction="0.5" />
+  </joint>
+  <joint name="joint_4" type="revolute">
+    <origin xyz="0.0282702 -0.132005 0.0390994" rpy="-2.35619 1.57079 2.35619" />
+    <parent link="link_3" />
+    <child link="link_4" />
+    <axis xyz="-0 -0 -1" />
+    <limit effort="20.0" velocity="1.05" lower="-3.141592653589793" upper="3.141592653589793" />
+    <dynamics damping="2.5" friction="0.5" />
+  </joint>
+  <joint name="joint_5" type="revolute">
+    <origin xyz="0.0330993 -1.38342e-18 0.202" rpy="-3.14159 -1.57079 -3.14159" />
+    <parent link="link_4" />
+    <child link="link_5" />
+    <axis xyz="-0 -0 -1" />
+    <limit effort="8.0" velocity="1.05" lower="-3.1416" upper="0.0" />
+    <dynamics damping="2.5" friction="0.5" />
+  </joint>
+  <link name="link_6">
+    <inertial>
+      <origin xyz="-0.000000 0.311087 0.273515" rpy="0 0 0" />
+      <mass value="0.0638" />
+      <inertia ixx="0.000021" ixy="0.000000" ixz="-0.000000" iyy="0.000021" iyz="-0.000000" izz="0.000041" />
+    </inertial>
+    <visual>
+      <origin xyz="-2.3067e-17 0.311087 0.267221" rpy="3.14159 6.21016e-17 1.47045e-22" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_48_1__body1.stl" />
+      </geometry>
+      <material name="imported_48_1__body1_material">
+        <color rgba="0.360784 0.243137 0.133333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-2.3067e-17 0.311087 0.267221" rpy="3.14159 6.21016e-17 1.47045e-22" />
+      <geometry>
+        <mesh filename="package://arm_description/meshes/imported_48_1__body1.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_6" type="revolute">
+    <origin xyz="1.967e-07 -0.0475002 0.0325005" rpy="1.9822 1.57079 -2.73018" />
+    <parent link="link_5" />
+    <child link="link_6" />
+    <axis xyz="0 0 1" />
+    <limit effort="8.0" velocity="1.05" lower="-3.141592653589793" upper="3.141592653589793" />
+    <dynamics damping="2.5" friction="0.5" />
+  </joint>
+  <ros2_control name="GazeboSystem" type="system">
+    <hardware>
+      <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+    </hardware>
+    <joint name="joint_1">
+      <command_interface name="position" />
+      <state_interface name="position" />
+      <state_interface name="velocity" />
+    </joint>
+    <joint name="joint_2">
+      <command_interface name="position" />
+      <state_interface name="position" />
+      <state_interface name="velocity" />
+    </joint>
+    <joint name="joint_3">
+      <command_interface name="position" />
+      <state_interface name="position" />
+      <state_interface name="velocity" />
+    </joint>
+    <joint name="joint_4">
+      <command_interface name="position" />
+      <state_interface name="position" />
+      <state_interface name="velocity" />
+    </joint>
+    <joint name="joint_5">
+      <command_interface name="position" />
+      <state_interface name="position" />
+      <state_interface name="velocity" />
+    </joint>
+    <joint name="joint_6">
+      <command_interface name="position" />
+      <state_interface name="position" />
+      <state_interface name="velocity" />
+    </joint>
+  </ros2_control>
+  <gazebo>
+    <plugin filename="/opt/ros/jazzy/lib/libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+      <parameters>$(find arm_description)/config/controllers.yaml</parameters>
+    </plugin>
+  </gazebo>
+</robot>

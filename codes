@@ -1,0 +1,49 @@
+
+ROBOT URDF
+source /workspaces/Capstone_Robot/install/setup.bash && ros2 launch arm_description display.launch.py
+
+FOXGLOVE 
+ros2 launch foxglove_bridge foxglove_bridge_launch.xml
+
+WEB SLIDERS
+python3 /workspaces/Capstone_Robot/web_sliders.py
+
+
+joint 5 
+-180 - 0
+
+joint 3 
+-94 - 100 
+
+joint 2
+-70 - 150 
+
+
+Terminal 1: 
+pkill -9 -f "foxglove_bridge|gz|robot_state_publisher|spawner|web_sliders" 2>/dev/null || true
+
+cd /workspaces/Capstone_Robot && \
+source install/setup.bash && \
+ros2 launch arm_description gazebo.launch.py
+
+Terminal 2: 
+source /workspaces/Capstone_Robot/install/setup.bash && \
+python3 /workspaces/Capstone_Robot/web_sliders.py
+
+
+REALLLL
+
+gazebo + foxglove_bridge
+pkill -9 -f "foxglove_bridge|gz|robot_state_publisher|spawner|web_sliders|servo_node" 2>/dev/null || true
+cd /workspaces/Capstone_Robot && source install/setup.bash && ros2 launch arm_description gazebo.launch.py
+
+web SLIDERS
+source /workspaces/Capstone_Robot/install/setup.bash && python3 /workspaces/Capstone_Robot/web_sliders.py
+
+dry mode 
+pkill -9 -f "foxglove_bridge|gz|robot_state_publisher|spawner|web_sliders|stm32_bridge" 2>/dev/null || true
+cd /workspaces/Capstone_Robot && source install/setup.bash && ros2 launch arm_description real_robot.launch.py
+
+FULL STACK
+source /workspaces/Capstone_Robot/install/setup.bash
+ros2 launch arm_description real_robot.launch.py
