@@ -6,16 +6,28 @@ from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 
 
+def find_repo_root():
+    # Walk upward from both installed share path and current working directory
+    starts = [os.path.dirname(os.path.abspath(__file__)), os.getcwd()]
+    for start in starts:
+        cur = start
+        for _ in range(8):
+            if os.path.exists(os.path.join(cur, "stm32_bridge.py")):
+                return cur
+            parent = os.path.dirname(cur)
+            if parent == cur:
+                break
+            cur = parent
+    return os.path.expanduser("~/Capstone_Robot")
+
+
 def generate_launch_description():
     pkg_dir = get_package_share_directory("arm_description")
     urdf_path = os.path.join(pkg_dir, "urdf", "robot.urdf")
     with open(urdf_path, "r") as f:
         robot_desc = f.read()
 
-    # Resolve repo root automatically (works in /workspaces/Capstone_Robot AND on Raspberry Pi)
-    repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
-    if not os.path.exists(os.path.join(repo_root, "stm32_bridge.py")):
-        repo_root = "/workspaces/Capstone_Robot"
+    repo_root = find_repo_root()
 
     port_arg = DeclareLaunchArgument(
         "port",
