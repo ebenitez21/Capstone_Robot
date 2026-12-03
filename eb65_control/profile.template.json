@@ -1,0 +1,66 @@
+{
+  "deadman_button": null,
+  "axes": {
+    "base_yaw": {
+      "pulses_per_rad": null,
+      "min_rad": null,
+      "max_rad": null,
+      "max_rad_s": null,
+      "max_rad_s2": null,
+      "dir_sign": null,
+      "joy_axis": null,
+      "joy_sign": null
+    },
+    "shoulder_pitch": {
+      "pulses_per_rad": null,
+      "min_rad": null,
+      "max_rad": null,
+      "max_rad_s": null,
+      "max_rad_s2": null,
+      "dir_sign": null,
+      "mate_sign": null,
+      "joy_axis": null,
+      "joy_sign": null
+    },
+    "elbow_pitch": {
+      "pulses_per_rad": null,
+      "min_rad": null,
+      "max_rad": null,
+      "max_rad_s": null,
+      "max_rad_s2": null,
+      "dir_sign": null,
+      "joy_axis": null,
+      "joy_sign": null
+    },
+    "forearm_roll": {
+      "pulses_per_rad": null,
+      "min_rad": null,
+      "max_rad": null,
+      "max_rad_s": null,
+      "max_rad_s2": null,
+      "dir_sign": null,
+      "joy_axis": null,
+      "joy_sign": null
+    },
+    "wrist_bend": {
+      "pulses_per_rad": null,
+      "min_rad": null,
+      "max_rad": null,
+      "max_rad_s": null,
+      "max_rad_s2": null,
+      "dir_sign": null,
+      "joy_axis": null,
+      "joy_sign": null
+    },
+    "tool_roll": {
+      "pulses_per_rad": null,
+      "min_rad": null,
+      "max_rad": null,
+      "max_rad_s": null,
+      "max_rad_s2": null,
+      "dir_sign": null,
+      "joy_axis": null,
+      "joy_sign": null
+    }
+  }
+}
